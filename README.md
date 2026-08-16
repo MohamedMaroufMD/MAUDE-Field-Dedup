@@ -1,4 +1,4 @@
-# maude-field-dedup
+# MAUDE-Field-Dedup
 
 A standalone script that removes duplicate values from **inside individual FDA MAUDE / openFDA device-event records** — for example, a report where `Device Problem 1` and `Device Problem 2` are the exact same code, or `Patient Problem 1`–`4` is really just two problems listed twice.
 
